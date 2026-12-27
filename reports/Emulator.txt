@@ -1,0 +1,67 @@
+12-24 02:43:32.612  2236  2236 F DEBUG   : pid: 2200, tid: 2224, name: RenderThread  >>> com.android.settings <<<
+12-24 02:43:59.937  2342  2342 F DEBUG   : pid: 2312, tid: 2335, name: RenderThread  >>> com.android.settings <<<
+12-24 02:44:38.510  2421  2421 F DEBUG   : pid: 2377, tid: 2401, name: RenderThread  >>> com.android.settings <<<
+12-24 02:44:31.670  1682  2375 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x10 in tid 2375 (RenderThread), pid 1682 (system_server)
+SYSTEM_READY
+cmd: Failure calling service package: Broken pipe (32)
+/data/app/cn.xstudy.ime-OEdARat5lm73h1i40BbBzQ==/base.apk
+d96df839bdeb1fdb5888e5fc2489ce47ecc8d8799299752235f9104deea20118  /data/app/cn.xstudy.ime-OEdARat5lm73h1i40BbBzQ==/base.apk
+Activity Resolver Table:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        ef0fccb cn.xstudy.ime/.MainActivity filter 81185b4
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+
+Service Resolver Table:
+  Non-Data Actions:
+      android.view.InputMethod:
+        9a3aca8 cn.xstudy.ime/.Keyboard filter 36af5dd permission android.permission.BIND_INPUT_METHOD
+          Action: "android.view.InputMethod"
+
+Key Set Manager:
+  [cn.xstudy.ime]
+      Signing KeySets: 6
+
+Packages:
+  Package [cn.xstudy.ime] (8909aa7):
+    userId=10116
+    pkg=Package{8daeb54 cn.xstudy.ime}
+    codePath=/data/app/cn.xstudy.ime-OEdARat5lm73h1i40BbBzQ==
+    resourcePath=/data/app/cn.xstudy.ime-OEdARat5lm73h1i40BbBzQ==
+    legacyNativeLibraryDir=/data/app/cn.xstudy.ime-OEdARat5lm73h1i40BbBzQ==/lib
+    primaryCpuAbi=null
+    secondaryCpuAbi=null
+    versionCode=1 minSdk=26 targetSdk=35
+    versionName=1.0
+    splits=[base]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{fe1fafd cn.xstudy.ime}
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE ]
+    dataDir=/data/user/0/cn.xstudy.ime
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    timeStamp=2026-12-24 02:44:25
+    firstInstallTime=2026-12-24 02:45:10
+    lastUpdateTime=2026-12-24 02:45:10
+    signatures=PackageSignatures{7d850ec version:3, signatures:[fe371464], past signatures:[]}
+    installPermissionsFixed=false
+    pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    User 0: ceDataInode=0 installed=true hidden=false suspended=false stopped=true notLaunched=true enabled=0 instant=false virtual=false
+      runtime permissions:
+
+    State: BOOTING
+    State: BOOTING
+    State: BOOTING
+    State: BOOTING
+    State: BOOTING
+    State: BOOTING
+
+    State: RUNNING_LOCKED
+Unknown input method cn.xstudy.ime/.Keyboard cannot be enabled for user #0
+cmd: Failure calling service input_method: Broken pipe (32)
+cmd: Can't find service: settings
+cmd: Can't find service: input_method
+Can't find service: user
+[  309.755938] init: Service 'zygote' (pid 1669) received signal 9
+[  614.365133] init: Service 'zygote' (pid 2690) received signal 9

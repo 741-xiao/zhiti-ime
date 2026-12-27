@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cn.xstudy.ime.StoreBenchmark" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-24T02:41:05" hostname="DESKTOP-1VIE2FG" time="124.522">
+  <properties/>
+  <testcase name="scale" classname="cn.xstudy.ime.StoreBenchmark" time="124.522"/>
+  <system-out><![CDATA[inserted=20000
+inserted=40000
+inserted=60000
+inserted=80000
+inserted=100000
+Store rows=100000 insertSec=109.7551275 dbMiB=599 JVMHeapSampleMiB=113
+Store 200 queries no result cache ms median=6.6677 p95=15.84 max=35.7006 below50=200
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

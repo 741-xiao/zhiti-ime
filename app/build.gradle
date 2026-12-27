@@ -1,0 +1,39 @@
+apply plugin: 'com.android.application'
+apply plugin: 'org.jetbrains.kotlin.android'
+if (project.hasProperty('asciiBuild')) layout.buildDirectory.set(file(project.property('asciiBuild')))
+android {
+    buildFeatures { buildConfig = true }
+    testOptions.unitTests.includeAndroidResources = true
+    namespace 'cn.xstudy.ime'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'cn.xstudy.ime'
+        minSdk 26
+        targetSdk 35
+        versionCode 97
+        versionName '0.97'
+        testInstrumentationRunner 'cn.xstudy.ime.ImeCheck'
+    }
+    kotlinOptions { jvmTarget = '17' }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    packaging { resources.excludes += ['META-INF/DEPENDENCIES','META-INF/versions/9/OSGI-INF/MANIFEST.MF'] }
+}
+tasks.withType(Test).configureEach {
+    if (project.hasProperty('testJars')) systemProperty 'robolectric.dependency.dir', project.property('testJars')
+    systemProperty 'robolectric.dependency.repo.url', 'https://repo.maven.apache.org/maven2'
+    // Each class gets a fresh app singleton and filesystem for the SQLite benchmark.
+    forkEvery = 1
+    maxHeapSize='768m'
+    testLogging { events 'passed','failed','skipped'; showStandardStreams = true }
+}
+dependencies {
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2'
+    implementation('com.tom-roush:pdfbox-android:2.0.27.0') { transitive=false }
+    testImplementation 'org.robolectric:robolectric:4.14.1'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.json:json:20250517'
+    testImplementation 'org.xerial:sqlite-jdbc:3.49.1.0'
+}

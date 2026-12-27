@@ -1,0 +1,5 @@
+BUILD SUCCESSFUL in 1m 37s
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+APK: D96DF839BDEB1FDB5888E5FC2489CE47ECC8D8799299752235F9104DEEA20118
+616 questions, 14 chapters, CSV equality, dictionary assets, no native binaries or signing keys: PASS

@@ -1,0 +1,5 @@
+<resources>
+    <string name="totals">共 %1$d 个题库  ·  %2$d 道题</string>
+    <string name="participate">%1$d 道题   ·   参与键盘检索</string>
+    <string name="indexing">建立索引　%1$d / %2$d</string>
+</resources>

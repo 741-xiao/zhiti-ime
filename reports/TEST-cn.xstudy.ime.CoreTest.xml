@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cn.xstudy.ime.CoreTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-24T02:39:40" hostname="DESKTOP-1VIE2FG" time="51.507">
+  <properties/>
+  <testcase name="pressure" classname="cn.xstudy.ime.CoreTest" time="51.214"/>
+  <testcase name="pinyin" classname="cn.xstudy.ime.CoreTest" time="0.089"/>
+  <testcase name="bank" classname="cn.xstudy.ime.CoreTest" time="0.065"/>
+  <testcase name="imports" classname="cn.xstudy.ime.CoreTest" time="0.137"/>
+  <system-out><![CDATA[rows=100000 indexSec=49.2380983 dbMiB=568 heapSampleMaxMiB=154
+灵敏度 => 在描述传感器的静态特性时，灵敏度的物理意义是？ 批次0
+lmd => 在描述传感器的静态特性时，灵敏度的物理意义是？ 批次0
+lingmindu => 电容式传感器灵敏度K 的物理意义是：单位位移引起的电容量______
+传感器 迟滞 => 迟滞反映了传感器内部摩擦、应力松弛等问题，通常用_______ 行程
+电涡流 => 电涡流式传感器的应用不包括（） 批次0
+热电偶 => 热电偶测温利用的是哪种物理效应?( ) 批次0
+电阻应变片 => 电阻应变片主要由四部分组成 批次0
+霍尔电压 => 霍尔电压与控制电流Ic 和磁感应强度B 及半导体厚度d 成正比。 批
+差动变压器 => 差动变压器式传感器是自感式传感器的一种。 批次0
+光电效应 => 什么是外光电效应和内光电效应？ 批次0
+零敏度 => 电容式传感器灵敏度K 的物理意义是：单位位移引起的电容量______
+灵敏渡 => 电容式传感器灵敏度K 的物理意义是：单位位移引起的电容量______
+灵悯度 => 电容式传感器灵敏度K 的物理意义是：单位位移引起的电容量______
+lingmimdu => 下列选项中错误的是（） 批次0
+依据传感器的工作原理，传感器分________、________、________ 三个部分组成。 => 依据传感器的工作原理，传感器分________、________、_
+100000 => 某K 型热电偶测温，冷端温度30°C，毫伏计读数为40.07 mV。
+warm 200 no result cache (ms) median=5.2945 p95=13.2487 max=16.7503
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

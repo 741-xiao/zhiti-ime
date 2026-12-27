@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cn.xstudy.ime.DeviceTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-24T02:44:20" hostname="DESKTOP-1VIE2FG" time="14.843">
+  <properties/>
+  <testcase name="registered" classname="cn.xstudy.ime.DeviceTest" time="11.65"/>
+  <testcase name="passwords" classname="cn.xstudy.ime.DeviceTest" time="0.059"/>
+  <testcase name="typing" classname="cn.xstudy.ime.DeviceTest" time="1.962"/>
+  <testcase name="formats" classname="cn.xstudy.ime.DeviceTest" time="0.613"/>
+  <testcase name="catalog" classname="cn.xstudy.ime.DeviceTest" time="0.557"/>
+  <system-out><![CDATA[sample.docx 1 Card(question=传感器是能够感受规定的被测量（________）并将其按照一定规律转换为易于处理的可用输出信号（通常是________）的器件或装置。, answer=非电量；电量, options=, explanation=, subject=传感器原理与应用, chapter=第1章 传感器概述, type=填空题, number=, bank=, id=0)
+sample.json 1 Card(question=传感器是能够感受规定的被测量（________）并将其按照一定规律转换为易于处理的可用输出信号（通常是________）的器件或装置。, answer=非电量；电量, options=, explanation=, subject=传感器原理与应用, chapter=第1章 传感器概述, type=填空题, number=1, bank=, id=0)
+sample.pdf 1 Card(question=传感器是能够感受规定的被测量（________）并将其按照一定规律转换为易于处理的
+可用输出信号（通常是________）的器件或装置。, answer=非电量；电量, options=, explanation=, subject=传感器原理与应用, chapter=第1章 传感器概述, type=填空题, number=, bank=, id=0)
+sample.txt 1 Card(question=传感器是能够感受规定的被测量（________）并将其按照一定规律转换为易于处理的可用输出信号（通常是________）的器件或装置。, answer=非电量；电量, options=, explanation=, subject=传感器原理与应用, chapter=第1章 传感器概述, type=填空题, number=, bank=, id=0)
+sample.xlsx 1 Card(question=传感器是能够感受规定的被测量（________）并将其按照一定规律转换为易于处理的可用输出信号（通常是________）的器件或装置。, answer=非电量；电量, options=, explanation=, subject=传感器原理与应用, chapter=第1章 传感器概述, type=填空题, number=1, bank=, id=0)
+传感器616题.csv 616 Card(question=传感器是能够感受规定的被测量（________）并将其按照一定规律转换为易于处理的可用输出信号（通常是________）的器件或装置。, answer=非电量；电量, options=, explanation=, subject=传感器原理与应用, chapter=第1章 传感器概述, type=填空题, number=1, bank=, id=0)
+传感器原理与应用 · 传感器原理与应用 · 第2章 传感器静态特性 · 单选题
+
+42. 在描述传感器的静态特性时，灵敏度的物理意义是？
+
+A. 传感器输出的最大偏差 B. 输出变化量与输入变化量之比 C. 输入量变化时，输出曲线不重合的现象 D. 多次测量同一输入量时的不一致性
+
+答案  B 输出变化量与输入变化量之比
+
+解析  灵敏度是描述传感器对输入量变化的响应程度的指标，其定义就是输出变化量与输入变化量之比。在静态特性曲线上，它表现为曲线的斜率。
+]]></system-out>
+  <system-err><![CDATA[Invalid ID 0x00000000.
+]]></system-err>
+</testsuite>
